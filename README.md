@@ -1,109 +1,105 @@
-![GrowthNation](assets/logo.svg)
+<p align="center">
+  <a href="https://sonsara.ai">
+    <img src="assets/hero.png" alt="Sonsara: grow revenue with people and agents" width="100%">
+  </a>
+</p>
 
-[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff8800?style=for-the-badge)](https://e2b.dev/startups)
-![License MIT](https://img.shields.io/badge/LICENSE-MIT-5555ff?style=for-the-badge)
+<h1 align="center">Grow revenue with people and agents</h1>
 
-# GrowthNation — MCP connector for AI agents
+<p align="center">
+  Revenue is the metric that matters most. Sonsara finds what's holding it back<br>
+  and focuses your people and agents on fixing it.
+</p>
 
-One plugin, one connector, no bundled skills: plug any agent into your company's
-**Agentic Transformation OS**.
+<p align="center">
+  <a href="https://sonsara.ai/how-it-works">How it works</a> &nbsp;&nbsp;
+  <a href="https://sonsara.ai/integrations">Integrations</a> &nbsp;&nbsp;
+  <a href="https://sonsara.ai/insights/">Insights</a> &nbsp;&nbsp;
+  <a href="https://sonsara.ai/trust">Trust Centre</a> &nbsp;&nbsp;
+  <a href="https://sonsara.ai/#book-a-demo"><b>Book a demo</b></a>
+</p>
 
-GrowthNation interviews your whole team by voice, turns what they actually do into
-per-department **AI agent skills** (security-audited, quality-scored, versioned), and
-serves them — together with your company's connected tools — through a single MCP
-server. This plugin is the door: `https://app.growthnation.ai/mcp`, OAuth, no API keys.
+## The AI-native operating engine
 
----
-
-## What your agent gets after signing in
-
-| Surface | What it is |
-|---|---|
-| **Your skill library** | One tool per skill your departments own — generated from voice interviews with your team, served fork-first (your personal version when you have one, the team's otherwise). Calling a skill returns its full bundle for the agent to run. |
-| **Your connected tools** | Google Workspace (Calendar, Drive, Sheets, Docs, Slides, Forms, Ads, Gmail), Slack, Notion, GitHub, Asana, Apollo, Fireflies, Fathom, Granola and more — one router tool per connector, credentials held server-side by your company. |
-| **`start-interview`** | Kick off your own voice interview — it feeds your department's skill library. |
-| **`department-audit`** | Your interview-grounded AI-readiness scorecard (the real one, not public-signal guesswork). |
-| **`create-skill`** | Propose a new skill into the company library — a manager approves, everyone gets it. |
-| **`report-feedback`** | Tell it when a skill or tool misbehaves — your personal skill version regenerates within ~2 minutes; check back for the new version. |
-
----
-
-## Install
-
-### Claude Code Terminal
-
-```bash
-/plugin marketplace add growthnation/GrowthNationPlugin
-/plugin install growthnation@growthnation
-/reload-plugins
-```
-
-Then sign in when the `growthnation` connector prompts (OAuth).
-
-**Optional — enable auto-update:** `/plugin`, then choose `Marketplaces` tab > `growthnation` > `Enable auto-update`
-
-### Claude Cowork / Code Desktop
-
-1. `Customize` > `Personal Plugins` > `+` > `Create Plugin` > `Add marketplace`, input `growthnation/GrowthNationPlugin`, click `Sync`
-2. `Plugins` > `Personal` > `growthnation`, click `+` on `growthnation`
-3. Approve the `growthnation` connector when prompted and sign in (OAuth).
-
-### Claude Chat Desktop
-
-Use **Add marketplace**, not "Upload plugin" (a ZIP upload fails validation; the marketplace import is the supported path).
-
-1. `Customize` > `Plugins` > `Personal` > click the `+` > **`Add marketplace`**.
-2. In **URL**, paste `growthnation/GrowthNationPlugin` (or the full `https://github.com/growthnation/GrowthNationPlugin`) and click **`Sync`** — "Growthnation is installed and ready to use."
-3. Open the plugin's **Connectors** tab and sign in to `growthnation` (OAuth).
-
-### ChatGPT
-
-ChatGPT connects straight to the same MCP server as a **ChatGPT app**:
-
-1. In ChatGPT: `Settings` > `Apps & Connectors` > enable `Developer mode` (under Advanced settings).
-2. `Create` a connector with the server URL `https://app.growthnation.ai/mcp`.
-3. Sign in when prompted (OAuth) — your skills and tools appear in the conversation.
-
-### Other Agents (Codex / Cursor / etc.)
-
-Add the MCP server to your agent's MCP configuration:
-
-```json
-{
-  "mcpServers": {
-    "growthnation": {
-      "type": "http",
-      "url": "https://app.growthnation.ai/mcp"
-    }
-  }
-}
-```
-
----
-
-## Usage
-
-Once connected, just work — the agent reaches for your skills when a task matches
-(each skill's description tells it when), and for your connected tools when it needs
-your systems. Useful direct asks:
-
-- *"What skills do I have?"* — lists your library.
-- *"Run my department audit."* — your AI-readiness scorecard.
-- *"Start my interview."* — feed the library with what you actually do.
-- *"That deck skill produced 40 pages — report it."* — feedback regenerates your
-  version within ~2 minutes.
+Sonsara is the AI-native operating engine for growing revenue. Most companies are busy with AI, but their people and tools are spread across work that does not move the number. Sonsara starts from the revenue goal, ties each team's metric to it, and finds where work stalls, repeats or waits on people. It ranks each person's work by what it is worth, and builds and runs AI agents for the valuable, repeatable tasks, securely and connected to the systems teams already use.
 
 ## How it works
 
-Your company runs GrowthNation: the org chart maps departments, an AI agent interviews
-every employee by voice, and per-department skills are generated from the transcripts —
-then security-audited, quality-scored, and versioned. Employees' feedback refines their
-own fork of a skill; managers approve the best forks into the team version. This MCP is
-the single serving surface for all of it, plus the gateway to your company's connected
-SaaS tools. Your IP stays with the company; credentials stay server-side.
+| Step | What happens |
+| --- | --- |
+| **Align** | Your leadership team sets the number the business has to hit, and each team's metric is tied to it. |
+| **Uncover** | Short interviews show where work stalls, repeats or waits on people. |
+| **Prioritise** | Work is ranked by its estimated effect on the number, reviewed by your leadership team. |
+| **Automate** | Build agents for the valuable, repeatable work, then run them securely in the cloud. |
+| **Improve** | Each fix is checked against the metric it was meant to move, and the next one is ranked. |
 
-Learn more: https://growthnation.ai
+Discovery interviews, the map and agents in Slack, Teams and Claude are in use with UK companies today. Revenue alignment, ranking and fix tracking run in a pilot with early customers.
 
-## License
+## See it
 
-MIT — see [LICENSE](LICENSE).
+### Find the bottlenecks that cost money
+
+People explain their work in a short voice interview, and Sonsara maps it. [More about discovery](https://sonsara.ai/discovery)
+
+<img src="assets/product/interview.png" alt="A Sonsara discovery interview with the process mapped beside it" width="100%">
+
+### See every team's work, and where agents fit
+
+One map of each team's jobs, the hours people estimate they take, and what is live, being built or worth doing next. [More about priorities](https://sonsara.ai/product/map)
+
+<img src="assets/product/map.webp" alt="The Sonsara map, showing each team's work and agent status" width="100%">
+
+### An agent for every team
+
+Each approved agent has an owner, a list of who can use it, and a log of every run. Actions that matter wait for a person to say yes. [More about agents](https://sonsara.ai/run-your-ai-tools)
+
+<img src="assets/product/vault.webp" alt="The Sonsara vault, with the Sales agent open on its access settings" width="100%">
+
+<sub>The people and companies shown in these screens are examples.</sub>
+
+## Works with what you already use
+
+Microsoft 365, Google, Copilot, Claude, ChatGPT, Gemini, Grok, Teams, SharePoint, Excel, Xero, HubSpot, Slack, Notion and [many more](https://sonsara.ai/integrations).
+
+## Who it is for
+
+- [Leadership teams](https://sonsara.ai/solutions/coo): see how every team works and where agents fit.
+- [Technology leaders](https://sonsara.ai/solutions/cto): put agents on the work that pays, connected to your systems and inside your rules.
+- [Private equity](https://sonsara.ai/solutions/private-equity): grow revenue and cut cost in every portfolio company, with one playbook.
+- [Consultants and agencies](https://sonsara.ai/for-consultants): run discovery interviews for every client.
+
+## Already a customer? Connect Sonsara to Claude
+
+Work with your company's agents and knowledge from a Claude chat. Add a custom connector with this address, then sign in with your Sonsara account:
+
+```text
+https://sonsara.ai/mcp
+```
+
+In Claude Code, this repository installs the same connector as a plugin:
+
+```text
+/plugin marketplace add growthnation/GrowthNationPlugin
+/plugin install growthnation@growthnation
+```
+
+## GrowthNation is now Sonsara
+
+<a href="https://sonsara.ai/insights/growthnation-is-now-sonsara">
+  <img src="assets/growthnation-is-now-sonsara.jpg" alt="GrowthNation is now Sonsara. Building the AI-native operating engine" width="100%">
+</a>
+
+[Read the story](https://sonsara.ai/insights/growthnation-is-now-sonsara)
+
+## See what's holding you back
+
+[Book a demo](https://sonsara.ai/#book-a-demo) and we'll show you where your revenue is stuck, and what to fix first. Or write to [hello@sonsara.ai](mailto:hello@sonsara.ai).
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logos/sonsara-lockup-light.svg">
+  <img src="assets/logos/sonsara-lockup-dark.svg" alt="Sonsara" height="32">
+</picture>
+
+<sub>Sonsara is a trading name of GrowthNation Inc. The connector files are under the <a href="LICENSE">MIT licence</a>. The Sonsara name, logos and the images in <code>assets/</code> are not: see the <a href="https://sonsara.ai/brand/">brand guidelines</a>.</sub>

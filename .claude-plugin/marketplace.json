@@ -1,14 +1,14 @@
 {
   "name": "growthnation",
   "owner": {
-    "name": "GrowthNation",
-    "email": "hello@growthnation.ai"
+    "name": "Sonsara",
+    "email": "hello@sonsara.ai"
   },
   "plugins": [
     {
       "name": "growthnation",
-      "version": "2.0.0",
-      "description": "The GrowthNation MCP connector — plug your agent into your company's Agentic Transformation OS. Sign in once (OAuth) and your agent gets your department's AI skill library as tools (generated from voice interviews with your team, security-audited, versioned, feedback-improving) plus your company's connected tools — Google Workspace, Slack, Notion, GitHub, Asana, Apollo, Fireflies, Fathom, Granola and more — through one gateway. Built-in: start-interview, department-audit, create-skill, report-feedback. No API keys — just sign in.",
+      "version": "2.1.0",
+      "description": "Sonsara helps companies grow revenue with people and AI agents. For customers: work with your company's agents and knowledge from Claude. Sign in with your Sonsara account.",
       "source": "./plugins/growthnation"
     }
   ]

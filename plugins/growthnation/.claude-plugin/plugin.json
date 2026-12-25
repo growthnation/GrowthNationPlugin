@@ -1,33 +1,21 @@
 {
   "name": "growthnation",
-  "version": "2.0.0",
-  "description": "The GrowthNation MCP connector — plug your agent into your company's Agentic Transformation OS. Sign in once (OAuth) and your agent gets your department's AI skill library as tools: skills generated from voice interviews with your actual team, security-audited, quality-scored, versioned, and served fork-first (your personal version when you have one, the team's otherwise). It also routes your company's connected tools — Google Workspace (Calendar, Drive, Sheets, Docs, Slides, Forms, Ads, Gmail), Slack, Notion, GitHub, Asana, Apollo, Fireflies, Fathom, Granola and more — through one gateway with credentials held server-side. Built-in tools: start-interview (feed your department's library with a voice interview), department-audit (your interview-grounded AI-readiness scorecard), create-skill (propose a skill to the company library), report-feedback (a misbehaving skill regenerates within ~2 minutes). No API keys — just sign in.",
+  "version": "2.1.0",
+  "description": "Sonsara helps companies grow revenue with people and AI agents. For customers: work with your company's agents and knowledge from Claude. Sign in with your Sonsara account.",
   "author": {
-    "name": "GrowthNation",
-    "email": "hello@growthnation.ai",
-    "url": "https://growthnation.ai"
+    "name": "Sonsara",
+    "email": "hello@sonsara.ai",
+    "url": "https://sonsara.ai"
   },
-  "homepage": "https://growthnation.ai",
+  "homepage": "https://sonsara.ai",
   "repository": "https://github.com/growthnation/GrowthNationPlugin",
   "license": "MIT",
   "keywords": [
+    "sonsara",
     "mcp",
-    "mcp connector",
-    "agentic transformation",
-    "ai transformation",
-    "ai readiness",
-    "ai audit",
-    "agent skills",
-    "skill library",
-    "department skills",
-    "employee interviews",
-    "automation discovery",
-    "tool gateway",
-    "google workspace",
-    "slack",
-    "notion",
-    "github",
-    "digital transformation",
-    "enterprise ai"
+    "ai agents",
+    "revenue",
+    "process discovery",
+    "company knowledge"
   ]
 }
