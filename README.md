@@ -70,7 +70,9 @@ Microsoft 365, Google, Copilot, Claude, ChatGPT, Gemini, Grok, Teams, SharePoint
 
 ## Already a customer? Connect Sonsara to Claude
 
-Work with your company's agents and knowledge from a Claude chat. Add a custom connector with this address, then sign in with your Sonsara account:
+Work with your company's agents and knowledge from a Claude chat. Sonsara is in Claude's connector directory: open **Connectors** in Claude, search for **Sonsara**, and sign in with your Sonsara account.
+
+Using another AI assistant, or adding it by hand? This is the address:
 
 ```text
 https://sonsara.ai/mcp

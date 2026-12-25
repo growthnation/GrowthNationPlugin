@@ -7,9 +7,9 @@
   "plugins": [
     {
       "name": "growthnation",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Sonsara helps companies grow revenue with people and AI agents. For customers: work with your company's agents and knowledge from Claude. Sign in with your Sonsara account.",
-      "source": "./plugins/growthnation"
+      "source": "./plugins/sonsara"
     }
   ]
 }
