@@ -2,7 +2,7 @@
   "mcpServers": {
     "growthnation": {
       "type": "http",
-      "url": "https://app.growthnation.ai/mcp"
+      "url": "https://sonsara.ai/mcp"
     }
   }
 }
