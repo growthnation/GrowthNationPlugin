@@ -1,0 +1,14 @@
+{
+  "name": "@growthnation/plugin",
+  "version": "2.1.1",
+  "type": "module",
+  "description": "The Sonsara connector: work with your company's agents and knowledge from your AI assistant.",
+  "license": "MIT",
+  "homepage": "https://sonsara.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/growthnation/GrowthNationPlugin.git",
+    "directory": "plugins/sonsara"
+  },
+  "private": false
+}

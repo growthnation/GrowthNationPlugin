@@ -1,0 +1,21 @@
+{
+  "name": "growthnation",
+  "version": "2.1.1",
+  "description": "Sonsara helps companies grow revenue with people and AI agents. For customers: work with your company's agents and knowledge from Claude. Sign in with your Sonsara account.",
+  "author": {
+    "name": "Sonsara",
+    "email": "hello@sonsara.ai",
+    "url": "https://sonsara.ai"
+  },
+  "homepage": "https://sonsara.ai",
+  "repository": "https://github.com/growthnation/GrowthNationPlugin",
+  "license": "MIT",
+  "keywords": [
+    "sonsara",
+    "mcp",
+    "ai agents",
+    "revenue",
+    "process discovery",
+    "company knowledge"
+  ]
+}
